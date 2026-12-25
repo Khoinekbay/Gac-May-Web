@@ -1,4 +1,4 @@
-const prefix='gac-may-'+self.registration.scope+'-', key=prefix+'4da950b16eb3'
+const prefix='gac-may-'+self.registration.scope+'-', key=prefix+'9a81868f23b7'
 const urls=['./','./index.html','./180.png','./192.png','./512.png','./app.webmanifest']
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const cache=await caches.open(key)

@@ -19,6 +19,6 @@ Bạn vẫn có thể dùng ứng dụng độc lập bằng cách dán văn b�
 
 ## Dung lượng và cập nhật
 
-Trong **Cài đặt → Đồng bộ riêng tư**, ứng dụng hiển thị dung lượng trống và hạn mức tải riêng của từng kho. Nếu kho chính không đủ chỗ, bản 1.5 tự lưu phần tiếp theo vào kho bổ sung đã cấu hình. Dữ liệu được mã hóa trước khi gửi. Điện thoại tự lấy các phần cần thiết và chỉ lưu chương sau khi đã nhận đủ.
+Từ bản 1.6, máy gửi đã kết nối Drive riêng sẽ dùng hai kho chính trước. Khi cả hai hết chỗ, ứng dụng tự lưu phần tiếp theo lên Drive. Các chương cũ ở nguyên vị trí. Chỉ máy gửi xem được dung lượng Google và kiểm tra chỗ trống trong **Cài đặt → Đồng bộ riêng tư**. Nếu hết chỗ, ứng dụng giữ bản quét trên máy tính, không tự mua thêm.
 
-Nếu đã ghép trên bản 1.4, đóng rồi mở lại ứng dụng khi có mạng để nhận bản mới. Tránh xóa dữ liệu trình duyệt. Khi kho hết chỗ hoặc dịch vụ tạm dừng, các bản lưu trên máy vẫn đọc được.
+Điện thoại đã ghép chỉ cần mở lại Gác Mây khi có mạng. Không cần đăng nhập Google hay nhập lại mã. Ứng dụng tự ghép các phần, kiểm tra rồi mới lưu chương để đọc ngoại tuyến. Đừng xóa dữ liệu trình duyệt. Nếu dịch vụ tạm dừng, các chương đã tải vẫn đọc được.
