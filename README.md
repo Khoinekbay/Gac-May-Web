@@ -16,3 +16,9 @@ Thư viện đọc ngoại tuyến cho trình duyệt. Ứng dụng mở đượ
 **Quyền riêng tư.** Chỉ nhập mã tại đúng trang Gác Mây. Người có mã còn hạn có thể nhận thư viện đã gửi. Dữ liệu được mã hóa trên máy gửi trước khi tải lên. Trên máy gửi có thể xem và ngắt từng thiết bị. Việc ngắt quyền không xóa những bản đã tải. Tránh dùng trình duyệt riêng tư và nhớ giữ bản sao trước khi xóa dữ liệu trình duyệt.
 
 Bạn vẫn có thể dùng ứng dụng độc lập bằng cách dán văn bản, nhập tệp CBZ hoặc ZIP và EPUB có chỉ mục Gác Mây.
+
+## Dung lượng và cập nhật
+
+Trong **Cài đặt → Đồng bộ riêng tư**, ứng dụng hiển thị dung lượng trống và hạn mức tải riêng của từng kho. Nếu kho chính không đủ chỗ, bản 1.5 tự lưu phần tiếp theo vào kho bổ sung đã cấu hình. Dữ liệu được mã hóa trước khi gửi. Điện thoại tự lấy các phần cần thiết và chỉ lưu chương sau khi đã nhận đủ.
+
+Nếu đã ghép trên bản 1.4, đóng rồi mở lại ứng dụng khi có mạng để nhận bản mới. Tránh xóa dữ liệu trình duyệt. Khi kho hết chỗ hoặc dịch vụ tạm dừng, các bản lưu trên máy vẫn đọc được.
